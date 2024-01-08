@@ -1,6 +1,8 @@
 # Analyseren
 In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren.
 
-[Figma bestand](https://www.figma.com/file/QrrNT8bw7BPh0S3qUmp5CK/Sprint-6?type=design&node-id=0-1&mode=design&t=RDDNLuByi8PcsILD-0)
+## Opdracht omschrijving
+‘We willen een webpage (Homepage) voor het merk caelor waar we een nieuwe visuele identiteit voor hebben gemaakt’
 
-Hier vind je de moodboard, kleuren palette, wireflow etc.
+
+[Figma bestand](https://www.figma.com/file/QrrNT8bw7BPh0S3qUmp5CK/Sprint-6?type=design&node-id=0-1&mode=design&t=RDDNLuByi8PcsILD-0)
