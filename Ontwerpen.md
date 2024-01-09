@@ -11,3 +11,8 @@ https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/
 Hierbij moet je de code pen van de hover animatie veranderen naar een on Click JS micro-interaction, en de carousel een andere styling geven denk aan:
 
 je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link naar de marketplace, vervolgens kan je op een pijl aan de linker-/rechterkant klikken en "scrollen" door de apps. De middelste icon is groot en volledig opacity aangezien de focus daarop ligt, de andere icons zijn vervaagt en worden steeds kleiner hoe verder ze zijn van de focused icon.
+
+## Schets van het concept:
+![Carousel](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/a826f1ef-9231-4682-84d1-a94006a070f4)
+![Phone design](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/21cbdfc3-3081-4c23-8e10-a1bd87568488)
+
