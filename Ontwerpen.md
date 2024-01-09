@@ -20,3 +20,9 @@ Design 2 van mobile:
 
 ![Phone design 2](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/4c899fab-d9b4-4a61-b180-37386a9b84c5)
 
+## Desktop schetsen:
+
+Logged in user homepage:
+
+![Logged in desktop design](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/f3a78bbc-ad97-4f68-80da-81c4f871b4c0)
+
