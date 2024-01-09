@@ -16,3 +16,7 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 ![Carousel](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/a826f1ef-9231-4682-84d1-a94006a070f4)
 ![Phone design](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/21cbdfc3-3081-4c23-8e10-a1bd87568488)
 
+Design 2 van mobile:
+
+![Phone design 2](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/4c899fab-d9b4-4a61-b180-37386a9b84c5)
+
