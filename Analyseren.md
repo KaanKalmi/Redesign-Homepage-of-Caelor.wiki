@@ -22,3 +22,9 @@ Caelor is een bedrijf dat partnered is met Atlassian, ze hebben apps gemaakt voo
 ## Wat krijgen wij mee van Alpha Tango?
 * Assets, waaronder: Fonts, Logo`s etc.
 * Styleguide
+
+## Wat is de huidige design van Caelor?
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/b8907144-d46b-4541-a8c5-bb91ff8f1317)
+
+## Rebrand van Alpha Tango:
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/b9c72675-6e92-42c7-b3ae-b1dd095f853f)
