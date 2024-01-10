@@ -24,4 +24,7 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 ![Breakdown schets](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7161668-cbb9-48ac-ae15-e87b8201e99e)
 
 
+## Colors:
+
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/b6649bf8-361d-49cf-8d3b-1cb98f9ef1f9)
 
