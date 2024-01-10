@@ -12,6 +12,7 @@ Hierbij moet je de code pen van de hover animatie veranderen naar een on Click J
 
 je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link naar de marketplace, vervolgens kan je op een pijl aan de linker-/rechterkant klikken en "scrollen" door de apps. De middelste icon is groot en volledig opacity aangezien de focus daarop ligt, de andere icons zijn vervaagt en worden steeds kleiner hoe verder ze zijn van de focused icon.
 
+> Toevoeging van Krijn: Maak gebruik van progressive enhancement, dit is sprint 9 materiaal. De product information sections kan je dus bijvoorbeeld aan en uit zetten via een micro interactie (JS), hierbij kan je desnoods de JS uitzetten en krijg je alles onder elkaar
 ## Schets van het concept:
 ![Carousel](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/a826f1ef-9231-4682-84d1-a94006a070f4)
 ![Phone design 2](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/4c899fab-d9b4-4a61-b180-37386a9b84c5)
