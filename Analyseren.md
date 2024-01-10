@@ -1,3 +1,58 @@
+## Briefing | Alpha Tango
+
+**Contactgegevens**
+
+Tobias van Veen | tobias@alphatango.com
+
+**Achtergrond informatie**
+
+https://alphatango.com/
+
+Alpha Tango is a creative studio, specialized in strategy, branding, design, and development.
+Our work is always at the intersection of design and technology.
+
+* Strategie, ontwerp, bouwen van product
+* Branding projecten, vrijwel altijd web of app
+* Product en service innovatie: apps, zie hallmarks, print on demand app. 
+* Organisational design: veel organisaties weten niet wat ze willen, zorgen dat iedereen gehoord voelt
+
+**Opdrachtomschrijving**
+
+> ‘We willen een webpage (Homepage) voor het merk Caelor waar we een nieuwe visuele identiteit voor hebben gemaakt’
+
+* Homepage 
+* Product carousel
+* Gebruiker: bedrijven
+* Atlassian marketplace
+
+**Doelgroep**
+
+bedrijven die gebruiksvriendelijke Jira tools willen gaan gebruiken.
+
+**Wie is de doelgroep**
+
+Voornamelijk bedrijven of zzp'ers
+
+**Wat willen zij laten zien aan de gebruikers**
+
+Zij willen laten zien dat zij gebruiksvriendelijke tools kunnen bieden aan bedrijven in plaats van de de gecompliceerde tools die Atlassian. 
+
+**Aanleiding**
+
+Alpha Tango heeft een rebrand gedaan voor Caelor, na aanleiding hiervan is er ook een nieuwe website nodig die past bij deze huisstijl.
+
+**Doelstelling**
+
+Een mobile first website creëren met interactie. 
+
+**Oplevering**
+
+Een responsive, interactieve, toegankelijke homepage waar de gebruiker info kan vinden over de producten van Caelor, in de nieuwe huisstijl
+
+**Gebruikers eindresultaat**
+
+Een werkende website die op verschillende apparaten te gebruiken is.
+***
 ## Wat verwacht Alpha Tango van mij?
 
 > "Wij willen een webpage (Homepage) voor het merk **caelor** waar we een nieuwe visuele identiteit voor hebben gemaakt."
