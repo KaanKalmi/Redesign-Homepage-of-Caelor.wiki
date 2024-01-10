@@ -30,10 +30,6 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 
 ## Figma:
 
-**Confluence Apps**
+**Confluence Apps en daarnaast de Jira Apps**
 
-![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/eec51db2-7ed0-42a0-9610-075ae9383ccc)
-
-**Jira Apps**
-
-![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/003064dd-d6d5-4f4c-a401-f641e981c855)
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7c736f9-b7c7-4037-ae61-35b5423c0157)
