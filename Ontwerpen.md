@@ -28,3 +28,12 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 
 ![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/b6649bf8-361d-49cf-8d3b-1cb98f9ef1f9)
 
+## Figma:
+
+**Confluence Apps**
+
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/eec51db2-7ed0-42a0-9610-075ae9383ccc)
+
+**Jira Apps**
+
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/003064dd-d6d5-4f4c-a401-f641e981c855)
