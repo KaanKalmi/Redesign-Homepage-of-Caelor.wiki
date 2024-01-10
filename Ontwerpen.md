@@ -16,9 +16,8 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 ![Carousel](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/a826f1ef-9231-4682-84d1-a94006a070f4)
 ![Phone design 2](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/4c899fab-d9b4-4a61-b180-37386a9b84c5)
 
-## Desktop schetsen:
+### Breakdown Schets:
+![Breakdown schets](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7161668-cbb9-48ac-ae15-e87b8201e99e)
 
-Logged in user homepage:
 
-![Logged in desktop design](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/f3a78bbc-ad97-4f68-80da-81c4f871b4c0)
 
