@@ -32,4 +32,4 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 
 **Confluence Apps en daarnaast de Jira Apps**
 
-![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7c736f9-b7c7-4037-ae61-35b5423c0157)
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/46c4dd37-2112-4381-a600-81adfb760f11)
