@@ -1,6 +1,6 @@
 # Bouwen
 
-> Tijdens het maken van de eerste versie van de carousel/slideshow, kwam ik achter een aantal problemen, hierbij heb ik bronnen gebruikt als css-tricks, mdn, github copilot chat en kevin powell. De JavaScript Code van deze commit heb ik geschreven en verbetert d.m.v Github Copilot chat. De uitleg dat gegeven werd was als volgt:
+Tijdens het maken van de eerste versie van de carousel/slideshow, kwam ik achter een aantal problemen, hierbij heb ik bronnen gebruikt als css-tricks, mdn, github copilot chat en kevin powell. De JavaScript Code van [Commit 50](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/commit/3fba4e363146a6c505bcfcff3e4dc588cac34f0b) heb ik geschreven en verbetert d.m.v Github Copilot chat. De uitleg dat gegeven werd was als volgt:
 
 > Here's a breakdown of the code:
 > * slideIndex is a global variable that keeps track of the current slide.
