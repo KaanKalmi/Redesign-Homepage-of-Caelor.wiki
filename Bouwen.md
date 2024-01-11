@@ -12,3 +12,6 @@ Tijdens het maken van de eerste versie van de carousel/slideshow, kwam ik achter
 > * It then adjusts slideIndex if it's out of bounds. This is done using the modulo operator (%) to wrap slideIndex around to the start or end of the slides array as necessary.
 > * It then hides all slides and deactivates all dots by looping through the slides and dots arrays and setting their styles and classes appropriately.
 > * Finally, it displays the current slide and activates the corresponding dot by setting their styles and classes.
+
+### Mobile version 11/1
+![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/6f33360c-b130-4160-82ed-6f9c4398f59e)
