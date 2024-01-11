@@ -14,3 +14,6 @@
 * eerst content bedenken, dan de structuur maken anders loop je tegen problemen.
 * Wat is de content? Wat is de juiste vorm heirvoor? zet het eerst op papier!
 * Uitklap menu van Ronaldo is cool, maar je moet het kunnen vullen.
+* Siteinspire en pinterest card UI opzoeken
+* idee is goed, maak het ruimtelijker en probeer het speelser te krijgen qua design.
+* Leg uit wat caelor zelf is voordat je de product carousel laat zien
