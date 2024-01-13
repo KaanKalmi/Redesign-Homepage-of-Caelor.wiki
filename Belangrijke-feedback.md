@@ -12,4 +12,9 @@ Voorbij regel 53 gebruik je ook geen `<p>` tags maar staat tekst los in een `<di
 Kies voor meer semantische HTML elementen en besteed aandacht aan de inhoud voor je naar layout schiet.
 
 Je CSS is netjes opgesplits en wort geimporteerd via `@import`, dit is voor jou als developer prettig maar kost 5x inladen in de browser, beter werk je in 1 bestand. Je hebt dubbele imports, fonts.css wordt zowel in style.css als in header.css ingeladen, de browser lost dat op maar al dit soort dingen kost een beetje extra tijd. Je CSS is verder best wel netjes.
+***
+### Krijn:
+**Schetsen Sprint 6:** 
 
+goed hoe je je (denk)proces laat zien, maar vergeet niet ook je breakdownschetsen te voorzien van code annotaties (voor HTML en CSS hints). 
+Dan heb je een begin, en kun je het ook met iemand hebben over je (code) plan.
