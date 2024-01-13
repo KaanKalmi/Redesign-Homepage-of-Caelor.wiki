@@ -1,3 +1,11 @@
+### Tobias en Lieselot:
+* Maak iets heftigs niet iets dat iedereen maakt, speel rond
+* Het is leuk als je een gradient gebruikt voor de header enzo.
+* provocatieve design gebruiken, zorg ervoor dat je de aandacht trekt
+* Siteinspire en pinterest card UI opzoeken
+* idee is goed, maak het ruimtelijker en probeer het speelser te krijgen qua design.
+* Leg uit wat caelor zelf is voordat je de product carousel laat zien
+***
 ### Justus:
 **S6 Mobile First aanpak:** 
 
