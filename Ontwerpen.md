@@ -22,7 +22,8 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 
 ### Breakdown/wireflow Schets:
 ![Breakdown schets](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7161668-cbb9-48ac-ae15-e87b8201e99e)
-![wireflow schets interactie](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/3e7958ff-68a3-41ff-9a38-7656697bee90)
+![wireflow schets interactie](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/3ac099f2-f269-4c97-930c-9775007a5b22)
+
 
 
 ## Colors:
