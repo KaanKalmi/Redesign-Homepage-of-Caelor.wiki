@@ -20,8 +20,9 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 ![Phone design 2](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/4c899fab-d9b4-4a61-b180-37386a9b84c5)
 ![L XL screen](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/c050c642-9b9e-4f38-a04f-a145d15f6c8b)
 
-### Breakdown Schets:
+### Breakdown/wireflow Schets:
 ![Breakdown schets](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/e7161668-cbb9-48ac-ae15-e87b8201e99e)
+![wireflow schets interactie](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/3e7958ff-68a3-41ff-9a38-7656697bee90)
 
 
 ## Colors:
@@ -33,3 +34,4 @@ je klikt op de icon en dan 'opent' het, hierbij krijg je extra info en een link 
 **Confluence Apps en daarnaast de Jira Apps**
 
 ![image](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/46c4dd37-2112-4381-a600-81adfb760f11)
+
