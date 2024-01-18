@@ -18,3 +18,6 @@
 * Siteinspire en pinterest card UI opzoeken
 * idee is goed, maak het ruimtelijker en probeer het speelser te krijgen qua design.
 * Leg uit wat caelor zelf is voordat je de product carousel laat zien
+***
+## Donderdag 18 Januari 13.00-14.00 
+* 
