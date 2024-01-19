@@ -7,4 +7,5 @@
 # [Integreren](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Integreren)
 # [Testen](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Testen)
 ### [User test](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/User-testing)
+### [Ingeschoten Issues bij anderen](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Ingeschoten-Issues)
 
