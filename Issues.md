@@ -1,4 +1,7 @@
 ### Issues die ik heb binnen gekregen:
+* [Closed Issues](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+is%3Aclosed)
+* [Open Issues](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/issues?q=is%3Aopen+is%3Aissue)
+
 Ze gingen voornamelijk over naming, details op de site (CSS properties zoals line-height, font size etc), idee suggesties, toegankelijkheid.
 
 Daarnaast heb ik ook een aantal issues over HTML validatie, zoals spaties in de namen van images (die zijn zo binnen gekomen van de opdrachttgever in my own) en  ook over alt teksten bij images.
