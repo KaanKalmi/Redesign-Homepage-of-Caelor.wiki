@@ -13,3 +13,11 @@ Ja en nee, het moet iets meer in details per richtlijn vind ik. Dit komt doordat
 ## Wat vind ik de perfecte wiki?
 <img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/744e082d-dd16-4834-9d3c-162f95de7c28" height=400px>
 
+## De presentatie
+Leden van de presentatie:
+- anna-Kyra
+- Inez
+- Kaan
+- Metehan
+
+
