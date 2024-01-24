@@ -1,0 +1,14 @@
+## Hoe is mijn wiki onderbouwt?
+
+Ik maak gebruik van meerdere pagina`s die ik dan in een custom sidebar sorteer, hierbij zorg ik ervoor dat je telkens maar een onderwerp tegelijk te zien krijgt in plaats van alles tegelijk. Net als de FDND site, die maakt ook gebruik van kleine sites die gelinkt zijn aan elkaar!
+
+## Wat kan beter aan mijn wiki?
+
+Ik vind dat ik beter kan documenteren per onderwerp, omdat ik het altijd heel erg compact en globaal houd. Voor de volgende  semester ga ik de focus er ook iets meer op leggen, zodat ik geen problemen krijg met documentatie.
+
+## Voldoet mijn wiki aan 1.3.3?
+
+Ja en nee, het moet iets meer in details per richtlijn vind ik. Dit komt doordat ik vaak erg globaal en compact documenteer en meestal ook niet documenteer wanneer ik direct een probleem/oplossing heb maar pas aan het eind.
+
+## Wat vind ik de perfecte wiki?
+
