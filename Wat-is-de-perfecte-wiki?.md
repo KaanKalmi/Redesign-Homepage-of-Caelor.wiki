@@ -11,4 +11,5 @@ Ik vind dat ik beter kan documenteren per onderwerp, omdat ik het altijd heel er
 Ja en nee, het moet iets meer in details per richtlijn vind ik. Dit komt doordat ik vaak erg globaal en compact documenteer en meestal ook niet documenteer wanneer ik direct een probleem/oplossing heb maar pas aan het eind.
 
 ## Wat vind ik de perfecte wiki?
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/744e082d-dd16-4834-9d3c-162f95de7c28" height=400px>
 
