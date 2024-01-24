@@ -19,5 +19,9 @@ Leden van de presentatie:
 - Inez
 - Kaan
 - Metehan
+- Viktor
 
+De presentatie ging over het concept van documenteren wiki:
+
+Ik dacht eraan om issues te gebruiken met de label documentation en dit dan elke week in een nieuwe issue zetten, dit kan per persoon in een team of individueel voor solo projecten. Hierna moet je dit linken in je wiki en kan je het bespreken in een standup, en documenteren onder week 1, waaronder je paginas toevoegt per fase dat je doorlopen hebt als team of individueel
 
