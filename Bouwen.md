@@ -1,4 +1,4 @@
-## Uitleg JS code
+## Uitleg JS code voor de carousel
 ```js
 let currentSlideIndex = 0;
 let slides = document.getElementsByClassName("carousel-item");
@@ -54,6 +54,9 @@ Vervolgens de functie changeslide(n), die functie verandert de slide met als arg
 En als laatst hebben wij de window.addEventListener op load, die zorgt ervoor dat wanneer de pagina laad dat de vorige/volgende knoppen werken, hierbij doen wij een even listener op beide knoppen voor een click, dus als je op de previousButton klikt gaat er 1 af van de currentSlideIndex, en bij nextSlideButton komt er 1 bij de currentSlideIndex. 
 
 En als laatst de showSlide() die called naar de 1ste slide zodat die zichzelf laat zien wanneer de pagina laad.
+
+### Voorbeeld van de carousel:
+![opera_P5glK8a0Dh](https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/fcb9ca69-82b1-4e81-bc14-76d439b9ebaa)
 
 ## Uitleg mobile first
 ### Mobile version 11/1
