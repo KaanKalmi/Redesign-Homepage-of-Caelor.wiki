@@ -62,8 +62,25 @@ En als laatst de showSlide() die called naar de 1ste slide zodat die zichzelf la
 ### Mobile version 18/1
 <img height=400px src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/1defaa25-4e7b-4b9a-83ce-217897453c6c">
 
-### Tablet version 18.1
+### Tablet version 18/1
 <img height=400px src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/2c4ded3a-fed3-48be-89c6-ee982450fe75">
+
+### Mobile version 25/1
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/dc66e14b-2d11-44a5-8bcf-93ed6b56d6d7" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/ec8f350d-8e2a-44cd-bb1a-f867e3470fb9" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/7e7b9e29-16d9-4220-b466-1bb0484b3b13" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/86a7eb69-0c27-4b90-a6a8-e64e07d1af03" height=350px display=inline>
+
+### Tablet version 25/1
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/dc66e14b-2d11-44a5-8bcf-93ed6b56d6d7" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/232afddf-004c-4c0b-887b-46b2f418a3d0" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/Redesign-Homepage-of-Caelor/assets/144000125/a58c174d-22dd-40e4-9f72-7f1c41a906ff" height=350px display=inline>
+
+
+### Desktop version 25/1
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/dc66e14b-2d11-44a5-8bcf-93ed6b56d6d7" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/ac134968-c6e9-4faf-9442-e2a14bb0339f" height=350px display=inline>
+<img src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/538b1ba6-a16e-4589-8f39-079e758aa4db" height=350px display=inline>
 
 Zoals je ziet heb ik hier telkens een betere en betere design gemaakt voor mobile en dat vervolgens als ik tevreden was vergroot voor tablet, en uiteindelijk ook is voor pc. Hierbij maakte ik gebruik van maar 2 breakpoints op 450/768px en 1024+px.
 
