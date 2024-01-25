@@ -1,5 +1,5 @@
 ## De site dat gepresenteerd werd:
-[De site](https://kaankalmi.github.io/the-startup-responsive-interactieve-website/)
+###  [De live site](https://kaankalmi.github.io/the-startup-responsive-interactieve-website/)
 
 ### Feedback voor mij
 * mooi design vooral de intro
