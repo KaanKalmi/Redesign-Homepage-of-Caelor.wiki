@@ -45,6 +45,15 @@ window.addEventListener('load', function() {
   showSlide();
 });
 ```
+we maken de 3 variabelen aan genaamd: currentSlideIndex, slides en dots.
+
+Hierna hebben we de functie showslide(), die is verantwoordelijk voor het displayen van de juiste slide en ook de juiste bijbehorende dot,
+
+Vervolgens de functie changeslide(n), die functie verandert de slide met als argument n, die word positief of negatief(wat 1 slide terug gaat) door het gebruik van n kunnen we berekenen dat wanneer currentSlideIndex hoger is dan de aantal slides, dat het terug gaat naar slide 1.
+
+En als laatst hebben wij de window.addEventListener op load, die zorgt ervoor dat wanneer de pagina laad dat de vorige/volgende knoppen werken, hierbij doen wij een even listener op beide knoppen voor een click, dus als je op de previousButton klikt gaat er 1 af van de currentSlideIndex, en bij nextSlideButton komt er 1 bij de currentSlideIndex. 
+
+En als laatst de showSlide() die called naar de 1ste slide zodat die zichzelf laat zien wanneer de pagina laad.
 
 ### Mobile version 11/1
 <img height=400px src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/6f33360c-b130-4160-82ed-6f9c4398f59e">
