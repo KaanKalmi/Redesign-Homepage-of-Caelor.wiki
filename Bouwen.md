@@ -1,4 +1,4 @@
-### Uitleg JS code
+## Uitleg JS code
 ```js
 let currentSlideIndex = 0;
 let slides = document.getElementsByClassName("carousel-item");
@@ -55,6 +55,7 @@ En als laatst hebben wij de window.addEventListener op load, die zorgt ervoor da
 
 En als laatst de showSlide() die called naar de 1ste slide zodat die zichzelf laat zien wanneer de pagina laad.
 
+## Uitleg mobile first
 ### Mobile version 11/1
 <img height=400px src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/6f33360c-b130-4160-82ed-6f9c4398f59e">
 
@@ -63,3 +64,35 @@ En als laatst de showSlide() die called naar de 1ste slide zodat die zichzelf la
 
 ### Tablet version 18.1
 <img height=400px src="https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/assets/144000125/2c4ded3a-fed3-48be-89c6-ee982450fe75">
+
+Zoals je ziet heb ik hier telkens een betere en betere design gemaakt voor mobile en dat vervolgens als ik tevreden was vergroot voor tablet, en uiteindelijk ook is voor pc. Hierbij maakte ik gebruik van maar 2 breakpoints op 450/768px en 1024+px.
+
+Voorbeeld:
+```css
+/* || Small Screen */
+footer { display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--primary-color);}
+
+.footer-element { padding-left: 16px; padding-right: 16px; font-size: 12px; list-style-type: none; text-decoration: none;
+     & dd { margin-left: 0; line-height: 1.6em; }
+     & dt { font-weight: bold; margin-bottom: .2em; text-align: center; }
+     & a { color: var(--text-color); text-decoration: none; }
+}
+
+/* || Medium Screen */
+@media screen and (min-width: 420px) {
+    footer { flex-direction: row; }
+
+    .footer-element { flex: auto; padding-left: 20px; padding-right: 20px; max-width: 45ch; 
+     & dt { font-size: 1.2em; font-weight: bold; margin-bottom: 1em; text-align: left; }
+     & dd { font-size: 12px; margin-left: 0; line-height: 1.6em; }
+    }  
+}
+
+/* || Large Screen */
+@media screen and (min-width: 1024px) {
+    .footer-element { flex: auto; padding-left: 20px; padding-right: 20px; max-width: 75ch; 
+     & dt { font-size: 20px; font-weight: bold; margin-bottom: 1em; text-align: left; }
+     & dd { font-size: 16px; margin-left: 0; line-height: 1.6em; }
+    }  
+}
+```
