@@ -9,4 +9,4 @@
 # [Testen](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Testen)
 - ### [User test](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/User-testing)
 - ### [Issues](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Issues)
-
+# [Sprint review](https://github.com/KaanKalmi/the-startup-responsive-interactieve-website/wiki/Sprint-review)
